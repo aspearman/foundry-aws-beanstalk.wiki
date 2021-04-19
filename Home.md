@@ -5,7 +5,8 @@ Before running the deployment workflow, several setup steps must be followed:
 
 1. Create an AWS account
 1. [Create an environment in Elastic Beanstalk](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.environments.html)
-1. tbd
+1. Set GitHub Actions secrets
+1. 
 
 Relevant docs:
 * [Using docker-compose with EB](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/single-container-docker-configuration.html)
